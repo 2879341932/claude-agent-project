@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri ''http://localhost:3001/health'' -Method GET | Select-Object -ExpandProperty Content\")",
+      "Bash(npm install:*)",
+      "Bash(timeout /t 1)",
+      "Bash(node:*)",
+      "Bash(npm --version)",
+      "Bash(npm uninstall:*)",
+      "Bash(git checkout:*)"
+    ]
+  }
+}

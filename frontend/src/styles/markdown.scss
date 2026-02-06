@@ -1,0 +1,59 @@
+/* 只保留复制按钮功能样式,其他全部使用 github-markdown-css */
+.markdown-body {
+  :deep(pre) {
+    position: relative;
+
+    .code-copy-btn-wrapper {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 10;
+      opacity: 0.7;
+      transition: opacity 0.2s ease;
+    }
+
+    .code-copy-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      padding: 0;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+
+      &:hover {
+        background: rgba(255, 255, 255, 1);
+        border-color: rgba(0, 0, 0, 0.2);
+        transform: scale(1.05);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      }
+
+      &:active {
+        transform: scale(0.95);
+      }
+
+      &.copied {
+        background: rgba(34, 197, 94, 0.1);
+        border-color: rgba(34, 197, 94, 0.3);
+      }
+
+      .copy-icon {
+        color: #24292f;
+        transition: color 0.2s ease;
+
+        &.copied {
+          color: #22c55e;
+        }
+      }
+    }
+
+    &:hover .code-copy-btn-wrapper {
+      opacity: 1;
+    }
+  }
+}
